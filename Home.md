@@ -23,9 +23,12 @@ Top KPIs:                    Recent Trends:
 ┌─────────────────────────┐ ┌─────────────────────────┐
 │ Win Rate: 42%           │ │ Player Win Trends      │
 │ Total Games: 156        │ │ [Chart: Line graph]    │
-│ Top Deck: Niv-Mizzet    │ ├─────────────────────────┤ │ Deck Placement Dist.   │
-└─────────────────────────┘ │ [Chart: Pie chart]     │
-                            └─────────────────────────┘
+│ Top Deck: Niv-Mizzet    │ 
+├─────────────────────────┤ 
+│ Deck Placement Dist.   │                │
+└─────────────────────────┘ 
+│ [Chart: Pie chart]     │                │           
+└─────────────────────────┘
 Player Rankings Table    Game Session History
 [Responsive Bootstrap table] [Nested results tables]
 ```
