@@ -11,12 +11,12 @@ A Flask web application to track Magic: The Gathering Commander game statistics 
 
 - **Game Logging**: Add/edit game sessions with player placements, decks, win conditions, and elimination details
 - **Player & Deck Stats**: Win rates, placement distribution, most-played decks, performance trends
-- **Interactive Dashboard** (planned): KPI cards, charts, and responsive tables built with Bootstrap 5
+- **Mobile Responsive** (development): Works on desktop, tablet, and phone browsers
 - **Data Migration** (development): Import existing Excel/CSV game logs into SQLAlchemy database
-- **Scryfall Integration** (planned): Hover-over card details for deck visualization
-- **Mobile Responsive**: Works on desktop, tablet, and phone browsers
 - **Admin Interface** (development) : Full CRUD operations for all data models
-- **VPS Deployable** (development: Production-ready with SQLite/PostgreSQL support
+- **VPS Deployable** (development): Production-ready with SQLite/PostgreSQL support
+- **Interactive Dashboard** (planned): KPI cards, charts, and responsive tables built with Bootstrap 5
+- **Scryfall Integration** (planned): Hover-over card details for deck visualization
 
 ## 🎮 Demo Stats Dashboard
 
