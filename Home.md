@@ -1,5 +1,7 @@
 Welcome to the MTGFlaskApp wiki!
 
+*Warning this is a work in progress and meant for me to learn Flask, there will be bugs*
+
 # MTGFlask - Commander Stats Tracker
 
 
@@ -21,14 +23,13 @@ A Flask web application to track Magic: The Gathering Commander game statistics 
 ```
 Top KPIs:                    Recent Trends:
 ┌─────────────────────────┐ ┌─────────────────────────┐
-│ Win Rate: 42%           │ │ Player Win Trends      │
-│ Total Games: 156        │ │ [Chart: Line graph]    │
-│ Top Deck: Niv-Mizzet    │ 
-├─────────────────────────┤ 
-│ Deck Placement Dist.   │                │
+│ Win Rate: 42%           │ │ Player Win Trends       │
+│ Total Games: 156        │ │ [Chart: Line graph]     │
+│ Top Deck: Niv-Mizzet    │ │ [Chart: Pie chart]      │                │
+├─────────────────────────┤ └─────────────────────────┘
+│ Deck Placement Dist.    │                │
 └─────────────────────────┘ 
-│ [Chart: Pie chart]     │                │           
-└─────────────────────────┘
+
 Player Rankings Table    Game Session History
 [Responsive Bootstrap table] [Nested results tables]
 ```
@@ -47,15 +48,13 @@ Extras:      Scryfall API + APScheduler (future cron jobs)
 
 ### Prerequisites
 - Python 3.8+
-- Git
 
 ### Installation
 ```bash
-git clone https://github.com/yourusername/mtgflask.git
-cd mtgflask
-python -m venv venv
-source venv/bin/activate  # Linux/Mac
-# venv\Scripts\activate  # Windows
+git clone https://github.com/mrkeyan/mtgflaskapp.git
+cd mtgflaskapp
+python -m venv env
+source env/bin/activate
 
 pip install -r requirements.txt
 ```
@@ -117,9 +116,9 @@ recent_games = GameSession.query.order_by(GameSession.date.desc()).limit(10)
 
 - [ ] APScheduler for weekly stats reports
 - [ ] Export to CSV/PDF
+- [ ] Import from CSV/Excel
 - [ ] Interactive dashboard
 - [ ] Scryfall integration
-- [ ] Import from CSV/Excel
 - [ ] Multi-league support
 
 ## 📞 Support
